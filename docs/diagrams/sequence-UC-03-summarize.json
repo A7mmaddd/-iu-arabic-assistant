@@ -1,0 +1,294 @@
+{
+  "format": "blueline-uml",
+  "version": 1,
+  "name": "Untitled model",
+  "author": "",
+  "modelVersion": "1.0",
+  "doc": "",
+  "rootId": "pkpswx3vb935i",
+  "packages": {
+    "pkpswx3vb935i": {
+      "id": "pkpswx3vb935i",
+      "name": "Untitled model",
+      "parentId": null,
+      "doc": ""
+    }
+  },
+  "diagrams": {
+    "dg7b8d5fkc42t": {
+      "id": "dg7b8d5fkc42t",
+      "kind": "sequence",
+      "name": "Summarize Content (UC-03)",
+      "pkgId": "pkpswx3vb935i",
+      "owner": null,
+      "doc": "",
+      "nodes": [
+        {
+          "id": "ndbll6ow1fpre",
+          "el": "ele4q4d7upfoo",
+          "x": 40,
+          "y": 40,
+          "w": 150,
+          "h": 575
+        },
+        {
+          "id": "ndjp3gkrhqv3m",
+          "el": "ell15znxdck44",
+          "x": 230,
+          "y": 40,
+          "w": 150,
+          "h": 575
+        },
+        {
+          "id": "ndhwkw6msgzol",
+          "el": "elxkd9v0ms159",
+          "x": 420,
+          "y": 40,
+          "w": 150,
+          "h": 575
+        },
+        {
+          "id": "ndch1xq1sqcwy",
+          "el": "elyvadty71a9g",
+          "x": 610,
+          "y": 40,
+          "w": 150,
+          "h": 575
+        },
+        {
+          "id": "ndhvvy55akown",
+          "el": "elyjnigkm63ei",
+          "x": 800,
+          "y": 40,
+          "w": 150,
+          "h": 575
+        },
+        {
+          "id": "nd0mz14og1byl",
+          "el": "el7lovd9jnvmm",
+          "x": 315,
+          "y": 260,
+          "w": 190,
+          "h": 40
+        },
+        {
+          "id": "nduacu25cdi74",
+          "el": "ellnqidj94jcs",
+          "x": 315,
+          "y": 350,
+          "w": 180,
+          "h": 40
+        }
+      ],
+      "links": [
+        {
+          "id": "ln67ryvgr2s6v",
+          "rel": "rly2nsv7e4lk2",
+          "style": "direct",
+          "y": 140
+        },
+        {
+          "id": "lntvcsvfmn0mr",
+          "rel": "rlsdjyewzaxsu",
+          "style": "direct",
+          "y": 185
+        },
+        {
+          "id": "lnatsrushlmx2",
+          "rel": "rl175qigs4gz4",
+          "style": "direct",
+          "y": 230
+        },
+        {
+          "id": "lnxqgilqyq1q1",
+          "rel": "rls93j3gaoakf",
+          "style": "direct",
+          "y": 320
+        },
+        {
+          "id": "lnkds7k60k9si",
+          "rel": "rllwwfkytxgdi",
+          "style": "direct",
+          "y": 410
+        },
+        {
+          "id": "lng0udllc80kx",
+          "rel": "rlb0t8gcjfjl3",
+          "style": "direct",
+          "y": 455
+        },
+        {
+          "id": "lnarrgo7mub9h",
+          "rel": "rlcy8yrkavml6",
+          "style": "direct",
+          "y": 500
+        }
+      ]
+    }
+  },
+  "elements": {
+    "ele4q4d7upfoo": {
+      "id": "ele4q4d7upfoo",
+      "type": "actorLifeline",
+      "name": "Student",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkpswx3vb935i",
+      "link": null
+    },
+    "ell15znxdck44": {
+      "id": "ell15znxdck44",
+      "type": "lifeline",
+      "name": ":GUI",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkpswx3vb935i",
+      "link": null
+    },
+    "elxkd9v0ms159": {
+      "id": "elxkd9v0ms159",
+      "type": "lifeline",
+      "name": ":Scanner",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkpswx3vb935i",
+      "link": null
+    },
+    "elyvadty71a9g": {
+      "id": "elyvadty71a9g",
+      "type": "lifeline",
+      "name": ":LLMService",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkpswx3vb935i",
+      "link": null
+    },
+    "elyjnigkm63ei": {
+      "id": "elyjnigkm63ei",
+      "type": "lifeline",
+      "name": "s: Summary",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkpswx3vb935i",
+      "link": null
+    },
+    "el7lovd9jnvmm": {
+      "id": "el7lovd9jnvmm",
+      "type": "note",
+      "name": "opt [summary saved before]",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkpswx3vb935i",
+      "link": null
+    },
+    "ellnqidj94jcs": {
+      "id": "ellnqidj94jcs",
+      "type": "note",
+      "name": "opt [no saved summary]",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkpswx3vb935i",
+      "link": null
+    }
+  },
+  "relations": {
+    "rly2nsv7e4lk2": {
+      "id": "rly2nsv7e4lk2",
+      "type": "message",
+      "src": "ele4q4d7upfoo",
+      "tgt": "ell15znxdck44",
+      "name": "summarize",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "sync",
+      "args": "frm, to"
+    },
+    "rlsdjyewzaxsu": {
+      "id": "rlsdjyewzaxsu",
+      "type": "message",
+      "src": "ell15znxdck44",
+      "tgt": "elxkd9v0ms159",
+      "name": "wait",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "sync",
+      "args": "h, frm, to, timeout"
+    },
+    "rl175qigs4gz4": {
+      "id": "rl175qigs4gz4",
+      "type": "message",
+      "src": "ell15znxdck44",
+      "tgt": "elxkd9v0ms159",
+      "name": "whole := ready",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "sync",
+      "args": "h, frm, to"
+    },
+    "rls93j3gaoakf": {
+      "id": "rls93j3gaoakf",
+      "type": "message",
+      "src": "ell15znxdck44",
+      "tgt": "elyjnigkm63ei",
+      "name": "create",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "return",
+      "args": ""
+    },
+    "rllwwfkytxgdi": {
+      "id": "rllwwfkytxgdi",
+      "type": "message",
+      "src": "ell15znxdck44",
+      "tgt": "elyvadty71a9g",
+      "name": "s := summarize",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "sync",
+      "args": "f, frm, to"
+    },
+    "rlb0t8gcjfjl3": {
+      "id": "rlb0t8gcjfjl3",
+      "type": "message",
+      "src": "elyvadty71a9g",
+      "tgt": "elyjnigkm63ei",
+      "name": "create",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "return",
+      "args": ""
+    },
+    "rlcy8yrkavml6": {
+      "id": "rlcy8yrkavml6",
+      "type": "message",
+      "src": "ell15znxdck44",
+      "tgt": "ele4q4d7upfoo",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "return",
+      "args": ""
+    }
+  }
+}

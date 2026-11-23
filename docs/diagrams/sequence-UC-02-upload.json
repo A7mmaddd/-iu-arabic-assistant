@@ -1,0 +1,368 @@
+{
+  "format": "blueline-uml",
+  "version": 1,
+  "name": "Untitled model",
+  "author": "",
+  "modelVersion": "1.0",
+  "doc": "",
+  "rootId": "pkwazbtadzzvy",
+  "packages": {
+    "pkwazbtadzzvy": {
+      "id": "pkwazbtadzzvy",
+      "name": "Untitled model",
+      "parentId": null,
+      "doc": ""
+    }
+  },
+  "diagrams": {
+    "dgq6vke2i4zmr": {
+      "id": "dgq6vke2i4zmr",
+      "kind": "sequence",
+      "name": "Upload Course File (UC-02)",
+      "pkgId": "pkwazbtadzzvy",
+      "owner": null,
+      "doc": "",
+      "nodes": [
+        {
+          "id": "nd2ustauxj20x",
+          "el": "els7eqq1mqbvb",
+          "x": 40,
+          "y": 40,
+          "w": 150,
+          "h": 735
+        },
+        {
+          "id": "nd3bvnx4aelim",
+          "el": "eldx7ku55q52n",
+          "x": 230,
+          "y": 40,
+          "w": 150,
+          "h": 735
+        },
+        {
+          "id": "ndytim6rdc4vz",
+          "el": "elwl0i0m740fy",
+          "x": 420,
+          "y": 40,
+          "w": 150,
+          "h": 735
+        },
+        {
+          "id": "ndga6rvlevja9",
+          "el": "eldqi7nf7b4x9",
+          "x": 610,
+          "y": 40,
+          "w": 150,
+          "h": 735
+        },
+        {
+          "id": "nd99xlhlezvqc",
+          "el": "elrywj63njigl",
+          "x": 800,
+          "y": 40,
+          "w": 150,
+          "h": 735
+        },
+        {
+          "id": "ndegm14p3mcgj",
+          "el": "el9z1zjdmkk3y",
+          "x": 990,
+          "y": 40,
+          "w": 150,
+          "h": 735
+        },
+        {
+          "id": "ndoed7zxkijt3",
+          "el": "el1v5gce8kdwz",
+          "x": 315,
+          "y": 260,
+          "w": 260,
+          "h": 58
+        },
+        {
+          "id": "ndo4c5t5szenv",
+          "el": "elrqii1lsccr8",
+          "x": 315,
+          "y": 330,
+          "w": 190,
+          "h": 40
+        },
+        {
+          "id": "nd2oqv976srdj",
+          "el": "el07prww40xrx",
+          "x": 695,
+          "y": 555,
+          "w": 200,
+          "h": 40
+        }
+      ],
+      "links": [
+        {
+          "id": "lnmatyw4rmw4k",
+          "rel": "rlul2s2o05779",
+          "style": "direct",
+          "y": 140
+        },
+        {
+          "id": "ln29e7bawy3n0",
+          "rel": "rl7s6mbhsbegp",
+          "style": "direct",
+          "y": 185
+        },
+        {
+          "id": "ln2xtz66ad2b1",
+          "rel": "rlz0u1j4tyqcx",
+          "style": "direct",
+          "y": 230
+        },
+        {
+          "id": "lnxv3kmmb1im6",
+          "rel": "rliex7vwxp4si",
+          "style": "direct",
+          "y": 390
+        },
+        {
+          "id": "ln1yqmcys8tsm",
+          "rel": "rl0zaoo4iy2v0",
+          "style": "direct",
+          "y": 435
+        },
+        {
+          "id": "lnzifjw3bnwe4",
+          "rel": "rlg5n0cgc7rhi",
+          "style": "direct",
+          "y": 480
+        },
+        {
+          "id": "lntuv364rnn2o",
+          "rel": "rlz7pho6pbzqg",
+          "style": "direct",
+          "y": 525
+        },
+        {
+          "id": "lnf5ndcdb38jp",
+          "rel": "rlxtvkmpbf9y3",
+          "style": "direct",
+          "y": 615
+        },
+        {
+          "id": "lnpu3wrzpebwr",
+          "rel": "rl4hkrb4rghal",
+          "style": "direct",
+          "y": 660
+        }
+      ]
+    }
+  },
+  "elements": {
+    "els7eqq1mqbvb": {
+      "id": "els7eqq1mqbvb",
+      "type": "actorLifeline",
+      "name": "Student",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkwazbtadzzvy",
+      "link": null
+    },
+    "eldx7ku55q52n": {
+      "id": "eldx7ku55q52n",
+      "type": "lifeline",
+      "name": ":GUI",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkwazbtadzzvy",
+      "link": null
+    },
+    "elwl0i0m740fy": {
+      "id": "elwl0i0m740fy",
+      "type": "lifeline",
+      "name": "f: CourseFile",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkwazbtadzzvy",
+      "link": null
+    },
+    "eldqi7nf7b4x9": {
+      "id": "eldqi7nf7b4x9",
+      "type": "lifeline",
+      "name": ":LLMService",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkwazbtadzzvy",
+      "link": null
+    },
+    "elrywj63njigl": {
+      "id": "elrywj63njigl",
+      "type": "lifeline",
+      "name": "p: Page",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkwazbtadzzvy",
+      "link": null
+    },
+    "el9z1zjdmkk3y": {
+      "id": "el9z1zjdmkk3y",
+      "type": "lifeline",
+      "name": ":Scanner",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkwazbtadzzvy",
+      "link": null
+    },
+    "el1v5gce8kdwz": {
+      "id": "el1v5gce8kdwz",
+      "type": "note",
+      "name": "opt [not valid]\nshow error: Only PDF/PPT/PPTX up to 300 MB are accepted",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkwazbtadzzvy",
+      "link": null
+    },
+    "elrqii1lsccr8": {
+      "id": "elrqii1lsccr8",
+      "type": "note",
+      "name": "opt [valid and file not read before]",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkwazbtadzzvy",
+      "link": null
+    },
+    "el07prww40xrx": {
+      "id": "el07prww40xrx",
+      "type": "note",
+      "name": "opt [file has scanned pages]",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkwazbtadzzvy",
+      "link": null
+    }
+  },
+  "relations": {
+    "rlul2s2o05779": {
+      "id": "rlul2s2o05779",
+      "type": "message",
+      "src": "els7eqq1mqbvb",
+      "tgt": "eldx7ku55q52n",
+      "name": "upload",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "sync",
+      "args": "file"
+    },
+    "rl7s6mbhsbegp": {
+      "id": "rl7s6mbhsbegp",
+      "type": "message",
+      "src": "eldx7ku55q52n",
+      "tgt": "elwl0i0m740fy",
+      "name": "create",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "return",
+      "args": ""
+    },
+    "rlz0u1j4tyqcx": {
+      "id": "rlz0u1j4tyqcx",
+      "type": "message",
+      "src": "eldx7ku55q52n",
+      "tgt": "elwl0i0m740fy",
+      "name": "valid := validate",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "sync",
+      "args": ""
+    },
+    "rliex7vwxp4si": {
+      "id": "rliex7vwxp4si",
+      "type": "message",
+      "src": "eldx7ku55q52n",
+      "tgt": "eldqi7nf7b4x9",
+      "name": "processFile",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "sync",
+      "args": "f"
+    },
+    "rl0zaoo4iy2v0": {
+      "id": "rl0zaoo4iy2v0",
+      "type": "message",
+      "src": "eldqi7nf7b4x9",
+      "tgt": "elrywj63njigl",
+      "name": "*create",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "return",
+      "args": ""
+    },
+    "rlg5n0cgc7rhi": {
+      "id": "rlg5n0cgc7rhi",
+      "type": "message",
+      "src": "eldqi7nf7b4x9",
+      "tgt": "elwl0i0m740fy",
+      "name": "encrypt",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "sync",
+      "args": ""
+    },
+    "rlz7pho6pbzqg": {
+      "id": "rlz7pho6pbzqg",
+      "type": "message",
+      "src": "eldx7ku55q52n",
+      "tgt": "el9z1zjdmkk3y",
+      "name": "start",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "sync",
+      "args": "h, name, ftype, raw, texts, info"
+    },
+    "rlxtvkmpbf9y3": {
+      "id": "rlxtvkmpbf9y3",
+      "type": "message",
+      "src": "el9z1zjdmkk3y",
+      "tgt": "eldqi7nf7b4x9",
+      "name": "*readScannedPages",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "sync",
+      "args": "raw, numbers"
+    },
+    "rl4hkrb4rghal": {
+      "id": "rl4hkrb4rghal",
+      "type": "message",
+      "src": "eldx7ku55q52n",
+      "tgt": "els7eqq1mqbvb",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "return",
+      "args": ""
+    }
+  }
+}

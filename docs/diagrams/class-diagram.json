@@ -1,0 +1,2771 @@
+{
+  "format": "blueline-uml",
+  "version": 1,
+  "name": "Untitled model",
+  "author": "",
+  "modelVersion": "1.0",
+  "doc": "",
+  "rootId": "pkfzbd4nl4ekg",
+  "packages": {
+    "pkfzbd4nl4ekg": {
+      "id": "pkfzbd4nl4ekg",
+      "name": "Untitled model",
+      "parentId": null,
+      "doc": ""
+    }
+  },
+  "diagrams": {
+    "dgz0epw7w4ekg": {
+      "id": "dgz0epw7w4ekg",
+      "kind": "class",
+      "name": "Class diagram",
+      "pkgId": "pkfzbd4nl4ekg",
+      "owner": null,
+      "doc": "",
+      "nodes": [
+        {
+          "id": "ndhf8ngzi9mte",
+          "el": "elpc4r8n09mte",
+          "x": 345,
+          "y": -2664,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "ndo2z4eago5if",
+          "el": "el1qipj9to5if",
+          "x": -260,
+          "y": -2610,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "nd1xl965mupyj",
+          "el": "eloibf9ucupyj",
+          "x": 1200,
+          "y": -2960,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "ndenelhchyd57",
+          "el": "elyskz9nfyd57",
+          "x": 190,
+          "y": -2144,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "ndbhxa86yayok",
+          "el": "el7m1744fayok",
+          "x": -30,
+          "y": -1710,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "nd6xp3ayrmej2",
+          "el": "el3pfea40mej2",
+          "x": 210,
+          "y": -1580,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "nd9sqqn3mumq8",
+          "el": "elxlgr553umq8",
+          "x": 930,
+          "y": -1864,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "ndqvibqdtxke4",
+          "el": "el4rdb1afxke4",
+          "x": 1430,
+          "y": -1860,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "nd8gww83efqbe",
+          "el": "el18osq70fqbe",
+          "x": -860,
+          "y": -2130,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "ndqniscouk2z7",
+          "el": "elwe6w2qak2z7",
+          "x": 1330,
+          "y": -2560,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "ndq9ajotvoj7m",
+          "el": "elbe2tj8yoj7m",
+          "x": 1360,
+          "y": -2080,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "ndldhsfsbx6lq",
+          "el": "el6o5dxjcx6lq",
+          "x": 500,
+          "y": -1804,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "ndezs2nqqkwf3",
+          "el": "els8kasuxkwf3",
+          "x": 240,
+          "y": -3050,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "ndezyjf2538v0",
+          "el": "eliz8niw538uz",
+          "x": -270,
+          "y": -2144,
+          "w": 180,
+          "h": 56
+        },
+        {
+          "id": "ndaytgpr445w0",
+          "el": "ellkeikpj45w0",
+          "x": -470,
+          "y": -2790,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "nd577ld8j6vvl",
+          "el": "elz47bbjr6vvl",
+          "x": -680,
+          "y": -2560,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "nduerp0kvivtu",
+          "el": "el2e5bm3kivtu",
+          "x": 420,
+          "y": -2430,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "ndj4g9fe2tizz",
+          "el": "elf5eueqdtizy",
+          "x": -390,
+          "y": -2350,
+          "w": 190,
+          "h": 100
+        },
+        {
+          "id": "ndjsxp0niafe2",
+          "el": "el8v691jxafe2",
+          "x": -540,
+          "y": -1800,
+          "w": 190,
+          "h": 70
+        },
+        {
+          "id": "nd10pg7b9wqew",
+          "el": "elmmsrcionbq5",
+          "x": -420,
+          "y": -1430,
+          "w": 190,
+          "h": 70
+        }
+      ],
+      "links": [
+        {
+          "id": "ln0px4hne5cai",
+          "rel": "rlehnz3bu5cai",
+          "style": "direct"
+        },
+        {
+          "id": "lndel0mqr5jgh",
+          "rel": "rle84o0w45jgh",
+          "style": "direct"
+        },
+        {
+          "id": "lnw3wktexceab",
+          "rel": "rlbx2pavdceab",
+          "style": "direct"
+        },
+        {
+          "id": "lnhfb5sd2q2en",
+          "rel": "rl1loawl1q2en",
+          "style": "direct"
+        },
+        {
+          "id": "lnc3u5h9gwvc1",
+          "rel": "rl4s7xx3dwvc1",
+          "style": "direct"
+        },
+        {
+          "id": "lnpc7xlkr08zv",
+          "rel": "rlp44cjtd08zv",
+          "style": "direct"
+        },
+        {
+          "id": "lntbe5tv4nu4p",
+          "rel": "rlgljdtlinu4p",
+          "style": "direct"
+        },
+        {
+          "id": "ln8wkt5smsacs",
+          "rel": "rl3e7bekrsacs",
+          "style": "direct"
+        },
+        {
+          "id": "lnun9lukxtrbs",
+          "rel": "rla808o95trbs",
+          "style": "direct"
+        },
+        {
+          "id": "lnlektt70tt7h",
+          "rel": "rlbbrwfi8tt7h",
+          "style": "direct"
+        },
+        {
+          "id": "ln510avjru09u",
+          "rel": "rlemg32qju09u",
+          "style": "direct"
+        },
+        {
+          "id": "lnhw12ur2yiww",
+          "rel": "rlxsilyzyyiww",
+          "style": "direct"
+        },
+        {
+          "id": "ln0swtp1zmj0d",
+          "rel": "rljorvhb8mj0d",
+          "style": "direct"
+        },
+        {
+          "id": "lnbyfgq808xi9",
+          "rel": "rl60rwlm58xi9",
+          "style": "direct"
+        },
+        {
+          "id": "ln5r2q0x69a6z",
+          "rel": "rlro3n4zl9a6z",
+          "style": "direct"
+        },
+        {
+          "id": "ln1i9ma126fv8",
+          "rel": "rlw2w3own6fv8",
+          "style": "direct"
+        },
+        {
+          "id": "lnimfqe2d9y40",
+          "rel": "rl9sukk579y40",
+          "style": "direct"
+        },
+        {
+          "id": "lntxfp5shb6bu",
+          "rel": "rlbgvdxs1b6bu",
+          "style": "direct"
+        },
+        {
+          "id": "lnd46bnerty4l",
+          "rel": "rlev1ckumty4l",
+          "style": "direct"
+        },
+        {
+          "id": "ln1q0k02py7fw",
+          "rel": "rlwek8b6ly7fw",
+          "style": "direct"
+        },
+        {
+          "id": "lnplsabt22z6q",
+          "rel": "rl501jeqn2z6q",
+          "style": "direct"
+        },
+        {
+          "id": "lnln55gzbkugh",
+          "rel": "rlay1lif2kugh",
+          "style": "direct"
+        },
+        {
+          "id": "lnyk2ho2hm1fk",
+          "rel": "rlfma43y1m1fk",
+          "style": "direct"
+        },
+        {
+          "id": "lnexambasedon01",
+          "rel": "rlexambasedon01",
+          "style": "direct"
+        },
+        {
+          "id": "lnsumtransl0001",
+          "rel": "rlsumtransl0001",
+          "style": "direct"
+        },
+        {
+          "id": "lnwxbi1ftitqw",
+          "rel": "rl3suql8n2g80",
+          "style": "direct"
+        }
+      ]
+    }
+  },
+  "elements": {
+    "elpc4r8n09mte": {
+      "id": "elpc4r8n09mte",
+      "type": "class",
+      "name": "User",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "ath3xmk90cjig",
+          "vis": "-",
+          "name": "name",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at68661huf61s",
+          "vis": "-",
+          "name": "email",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at15y30lyhcqf",
+          "vis": "-",
+          "name": "files",
+          "type": "List<CourseFile>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atili0mmdv81l",
+          "vis": "-",
+          "name": "logged_in",
+          "type": "bool",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": [
+        {
+          "id": "opdifhn9lfulp",
+          "vis": "+",
+          "name": "loginWithGoogle",
+          "params": "",
+          "ret": "bool",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "ophr661zfm3s2",
+          "vis": "+",
+          "name": "logOut",
+          "params": "",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    },
+    "el1qipj9to5if": {
+      "id": "el1qipj9to5if",
+      "type": "class",
+      "name": "Student",
+      "stereotype": "",
+      "doc": "Exam mode : while a student taking an exam attempt all other survices are blocked , leaving the page calls recordTabLeave",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "atvzrsamw9uhi",
+          "vis": "-",
+          "name": "role",
+          "type": "str",
+          "mult": "",
+          "def": "\"student\"",
+          "isStatic": true,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at5tqm7kepou8",
+          "vis": "-",
+          "name": "messages",
+          "type": "List<ChatMessage>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": [
+        {
+          "id": "op9cxzvnok174",
+          "vis": "+",
+          "name": "uploadFile",
+          "params": "f: CourseFile",
+          "ret": "bool",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opgdslc48qk10",
+          "vis": "+",
+          "name": "requestSummary",
+          "params": "ai: AIService, f: CourseFile, a: int, b: int",
+          "ret": "Summary",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "oprbbgrvzqzhx",
+          "vis": "+",
+          "name": "requestTranslation",
+          "params": "ai: AIService, f: CourseFile, a: int, b: int",
+          "ret": "Translation",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opww3d2cy1eix",
+          "vis": "+",
+          "name": "askTutor",
+          "params": "ai: AIService, f: CourseFile, q: str, replyTo: ChatMessage",
+          "ret": "ChatMessage",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "op9gxnj952ppb",
+          "vis": "+",
+          "name": "askByVoice",
+          "params": "ai: AIService, f: CourseFile, audio: str, replyTo: ChatMessage",
+          "ret": "ChatMessage",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opksyaqwf3es5",
+          "vis": "+",
+          "name": "listenTo",
+          "params": "msg: ChatMessage",
+          "ret": "str",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opjh7ukywtih6",
+          "vis": "+",
+          "name": "requestQuiz",
+          "params": "ai: AIService, f: CourseFile, n: int, language: str, frm: int, to: int",
+          "ret": "Quiz",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opispvptutxzd",
+          "vis": "+",
+          "name": "takeExam",
+          "params": "exam: Exam, answers: List<str>",
+          "ret": "ExamAttempt",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    },
+    "eloibf9ucupyj": {
+      "id": "eloibf9ucupyj",
+      "type": "class",
+      "name": "Instructor",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "atrhgh9y2ss4b",
+          "vis": "-",
+          "name": "role",
+          "type": "str",
+          "mult": "",
+          "def": "\"instructor\"",
+          "isStatic": true,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atntrv26apsvk",
+          "vis": "-",
+          "name": "exams",
+          "type": "List<Exam>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": [
+        {
+          "id": "optze70qrabik",
+          "vis": "+",
+          "name": "uploadFile",
+          "params": "f: CourseFile",
+          "ret": "bool",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "op5ykgcydemgw",
+          "vis": "+",
+          "name": "generateExam",
+          "params": "ai: AIService, f: CourseFile, n: int, language: str, frm: int, to: int",
+          "ret": "Exam",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opxrjic7sw47n",
+          "vis": "+",
+          "name": "reviewQuestion",
+          "params": "q: ExamQuestion",
+          "ret": "ExamQuestion",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "op528f8uqfcfk",
+          "vis": "+",
+          "name": "editQuestion",
+          "params": "ai: AIService, exam: Exam, q: ExamQuestion, text: str, options: List<str>, correctAnswer: str",
+          "ret": "ExamQuestion",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opfvm1sfrx3ff",
+          "vis": "+",
+          "name": "deleteQuestion",
+          "params": "exam: Exam, q: ExamQuestion",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opmlmyusog2l3",
+          "vis": "+",
+          "name": "addOwnQuestion",
+          "params": "ai: AIService, exam: Exam, q: ExamQuestion",
+          "ret": "ExamQuestion",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opcfffzmu4hx0",
+          "vis": "+",
+          "name": "publishExam",
+          "params": "exam: Exam",
+          "ret": "str",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opeezrhp5gl9h",
+          "vis": "+",
+          "name": "printExam",
+          "params": "exam: Exam, withAnswers: bool",
+          "ret": "str",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opc10zqkdh6yk",
+          "vis": "+",
+          "name": "copyExam",
+          "params": "exam: Exam, withAnswers: bool",
+          "ret": "str",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "op8kfpnajhoo8",
+          "vis": "+",
+          "name": "viewResults",
+          "params": "exam: Exam",
+          "ret": "List<ExamAttempt>",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    },
+    "elyskz9nfyd57": {
+      "id": "elyskz9nfyd57",
+      "type": "class",
+      "name": "CourseFile",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "atpu9da97o74l",
+          "vis": "-",
+          "name": "ALLOWED",
+          "type": "Set<str>",
+          "mult": "",
+          "def": "{\"pdf\", \"ppt\", \"pptx\"}",
+          "isStatic": true,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atru6c1c2h1oq",
+          "vis": "-",
+          "name": "MAX",
+          "type": "int",
+          "mult": "",
+          "def": "300 MB",
+          "isStatic": true,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atkr67uzqeqcr",
+          "vis": "-",
+          "name": "id",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at2hulxh5516w",
+          "vis": "-",
+          "name": "hash",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atl7k26oaysn6",
+          "vis": "-",
+          "name": "fileName",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at3euhyhfzht1",
+          "vis": "-",
+          "name": "fileType",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atu1kpmxqzqpz",
+          "vis": "-",
+          "name": "size",
+          "type": "int",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atp5fqn7sfbem",
+          "vis": "-",
+          "name": "owner",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at6onnlwqm120",
+          "vis": "-",
+          "name": "uploadDate",
+          "type": "date",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at0k4nygs1n6c",
+          "vis": "-",
+          "name": "retentionUntil",
+          "type": "date",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at532ft0cg3v6",
+          "vis": "-",
+          "name": "raw",
+          "type": "bytes",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atnh0vrtpyx6m",
+          "vis": "-",
+          "name": "pages",
+          "type": "List<Page>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at29b5652e7fy",
+          "vis": "-",
+          "name": "summaries",
+          "type": "List<Summary>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atps0u8jd43ft",
+          "vis": "-",
+          "name": "translations",
+          "type": "List<Translation>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at9ckntbldg7r",
+          "vis": "-",
+          "name": "quizzes",
+          "type": "List<Quiz>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": [
+        {
+          "id": "oppjf0iup2wt7",
+          "vis": "+",
+          "name": "validate",
+          "params": "",
+          "ret": "bool",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "op3uwvloo3d3v",
+          "vis": "+",
+          "name": "encrypt",
+          "params": "",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "op94pp4ck3uy8",
+          "vis": "+",
+          "name": "getPages",
+          "params": "",
+          "ret": "List<Page>",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    },
+    "el7m1744fayok": {
+      "id": "el7m1744fayok",
+      "type": "class",
+      "name": "Page",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "atd13h49hbedm",
+          "vis": "-",
+          "name": "pageNumber",
+          "type": "int",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atuz12pazbns4",
+          "vis": "-",
+          "name": "text",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at3n728ewbzu6",
+          "vis": "-",
+          "name": "isRTL",
+          "type": "bool",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": []
+    },
+    "el3pfea40mej2": {
+      "id": "el3pfea40mej2",
+      "type": "class",
+      "name": "Summary",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "at3kjv5fexqem",
+          "vis": "-",
+          "name": "id",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "attbkz4skni0r",
+          "vis": "-",
+          "name": "bulletPoints",
+          "type": "List<str>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at78arxroo6vd",
+          "vis": "-",
+          "name": "keyTerms",
+          "type": "List<str>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at5kqhju0ort4",
+          "vis": "-",
+          "name": "pageFrom",
+          "type": "int",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at6ykg44zoyi0",
+          "vis": "-",
+          "name": "pageTo",
+          "type": "int",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "athyn4sy1ph8b",
+          "vis": "-",
+          "name": "createdAt",
+          "type": "date",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atjqpv1ikb7cw",
+          "vis": "-",
+          "name": "sections",
+          "type": "List<dict>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at99pup95p3bl",
+          "vis": "-",
+          "name": "coverage",
+          "type": "dict",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": []
+    },
+    "elxlgr553umq8": {
+      "id": "elxlgr553umq8",
+      "type": "class",
+      "name": "Quiz",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "atl28pdzd0bdo",
+          "vis": "-",
+          "name": "id",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atzwk3644gj93",
+          "vis": "-",
+          "name": "questions",
+          "type": "List<MCQQuestion>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at3m8v2y8vi3g",
+          "vis": "-",
+          "name": "sourceFile",
+          "type": "CourseFile",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at1v9umtmvfjw",
+          "vis": "-",
+          "name": "score",
+          "type": "int",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atout7xl0v6e0",
+          "vis": "-",
+          "name": "createdAt",
+          "type": "date",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": [
+        {
+          "id": "opqbdg5z6vqgi",
+          "vis": "+",
+          "name": "submitAnswers",
+          "params": "answers: List<str>",
+          "ret": "int",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    },
+    "el4rdb1afxke4": {
+      "id": "el4rdb1afxke4",
+      "type": "class",
+      "name": "MCQQuestion",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "atejmj842xwsi",
+          "vis": "-",
+          "name": "questionText",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at64q50txy0gy",
+          "vis": "-",
+          "name": "options",
+          "type": "List<str>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atvsjxca7ybnn",
+          "vis": "-",
+          "name": "correctAnswer",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atjz2iktcyl0k",
+          "vis": "-",
+          "name": "explanation",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": [
+        {
+          "id": "op80d7uwsyrtg",
+          "vis": "+",
+          "name": "checkAnswer",
+          "params": "choice: str",
+          "ret": "bool",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    },
+    "el18osq70fqbe": {
+      "id": "el18osq70fqbe",
+      "type": "class",
+      "name": "LLMService",
+      "stereotype": "Service",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "at5blq0ncg2uu",
+          "vis": "-",
+          "name": "models",
+          "type": "List<str>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atb1t1qk76ba1",
+          "vis": "-",
+          "name": "LLMService",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at35g4scmal71",
+          "vis": "-",
+          "name": "client",
+          "type": "genai.Client",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atuyg52rnwcm1",
+          "vis": "-",
+          "name": "thinking",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": [
+        {
+          "id": "op1fe1e6y6p7l",
+          "vis": "+",
+          "name": "processFile",
+          "params": "f: CourseFile",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "op72zjr9b2zrn",
+          "vis": "+",
+          "name": "readScannedPages",
+          "params": "raw: bytes, numbers: List<int>",
+          "ret": "dict<int, str>",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opuaca7uc1kn4",
+          "vis": "+",
+          "name": "summarize",
+          "params": "f: CourseFile, frm: int, to: int",
+          "ret": "Summary",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "oprb090vjjc6c",
+          "vis": "+",
+          "name": "translatePart",
+          "params": "f: CourseFile, frm: int, to: int",
+          "ret": "Translation",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opr3a14rn87f3",
+          "vis": "+",
+          "name": "translateSummary",
+          "params": "s: Summary",
+          "ret": "Translation",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opuluy77ox0fm",
+          "vis": "+",
+          "name": "answer",
+          "params": "f: CourseFile, q: str, history: List<ChatMessage>",
+          "ret": "str",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "op5z70gdma5yr",
+          "vis": "+",
+          "name": "generateQuiz",
+          "params": "f: CourseFile, n: int, language: str, frm: int, to: int",
+          "ret": "Quiz",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opmkrsqr0lyjf",
+          "vis": "+",
+          "name": "generateExam",
+          "params": "f: CourseFile, n: int, language: str, frm: int, to: int",
+          "ret": "Exam",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opd5ch9b0c4jz",
+          "vis": "+",
+          "name": "addArabic",
+          "params": "qs: List<ExamQuestion>",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "op1qtgdhsotlq",
+          "vis": "+",
+          "name": "bilingualQuestion",
+          "params": "text: str, options: List<str>",
+          "ret": "tuple",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "oppgwcc0l2mad",
+          "vis": "+",
+          "name": "verifyQuestion",
+          "params": "f: CourseFile, q: ExamQuestion",
+          "ret": "bool",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    },
+    "elwe6w2qak2z7": {
+      "id": "elwe6w2qak2z7",
+      "type": "class",
+      "name": "Exam",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "atbk6lmk8k6kd",
+          "vis": "-",
+          "name": "id",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at3c9hgn44z45",
+          "vis": "-",
+          "name": "questions",
+          "type": "List<ExamQuestion>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atfa9wk0ckh9s",
+          "vis": "-",
+          "name": "language",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at2017avia9ho",
+          "vis": "-",
+          "name": "title",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atzlt3h6f8so6",
+          "vis": "-",
+          "name": "sourceFile",
+          "type": "CourseFile",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atwe1p985kvcv",
+          "vis": "-",
+          "name": "createdAt",
+          "type": "date",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at295mfdiy9yr",
+          "vis": "-",
+          "name": "isPublished",
+          "type": "bool",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atuw0aiocleul",
+          "vis": "-",
+          "name": "code",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atqtlyjtj3cbf",
+          "vis": "-",
+          "name": "attempts",
+          "type": "List<ExamAttempt>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": [
+        {
+          "id": "opet1icp0lj71",
+          "vis": "+",
+          "name": "addQuestion",
+          "params": "q: ExamQuestion",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opy4ds9qvly9v",
+          "vis": "+",
+          "name": "removeQuestion",
+          "params": "q: ExamQuestion",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opczzmhuwjs2e",
+          "vis": "+",
+          "name": "publish",
+          "params": "",
+          "ret": "str",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opk05o57viw21",
+          "vis": "+",
+          "name": "attemptOf",
+          "params": "email: str",
+          "ret": "ExamAttempt",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "op9b9liu1l8b9",
+          "vis": "+",
+          "name": "startAttempt",
+          "params": "student: Student",
+          "ret": "ExamAttempt",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opl5q96h7b3cm",
+          "vis": "+",
+          "name": "submitAttempt",
+          "params": "student: Student, answers: List<str>",
+          "ret": "ExamAttempt",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opnlkswe60wmf",
+          "vis": "+",
+          "name": "mostMissedQuestions",
+          "params": "n: int",
+          "ret": "List<int>",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opsxbwqekp8tm",
+          "vis": "+",
+          "name": "exportText",
+          "params": "withAnswers: bool",
+          "ret": "str",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    },
+    "elbe2tj8yoj7m": {
+      "id": "elbe2tj8yoj7m",
+      "type": "class",
+      "name": "ExamQuestion",
+      "stereotype": "",
+      "doc": "this class inhertince from msq class without the method",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "at4neg0h8742u",
+          "vis": "-",
+          "name": "source",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atbr8dtm4g4p5",
+          "vis": "-",
+          "name": "isVerified",
+          "type": "bool",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at7fn26j7fhhv",
+          "vis": "-",
+          "name": "evidencePage",
+          "type": "int",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at4s88oovtzt6",
+          "vis": "-",
+          "name": "verifyNote",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at9hj2pw5k4ox",
+          "vis": "-",
+          "name": "ar",
+          "type": "dict",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": [
+        {
+          "id": "opbita14i0vvq",
+          "vis": "+",
+          "name": "clean",
+          "params": "text: str, options: List<str>, correctAnswer: str",
+          "ret": "tuple",
+          "isStatic": true,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "oprk1ktplqomq",
+          "vis": "+",
+          "name": "edit",
+          "params": "text: str, options: List<str>, correctAnswer: str",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    },
+    "el6o5dxjcx6lq": {
+      "id": "el6o5dxjcx6lq",
+      "type": "class",
+      "name": "Translation",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "atx201y2bxg7u",
+          "vis": "-",
+          "name": "sourceText",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at22jqpcaxirc",
+          "vis": "-",
+          "name": "translatedText",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atkqm1mm9xnth",
+          "vis": "-",
+          "name": "targetLanguage",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": []
+    },
+    "els8kasuxkwf3": {
+      "id": "els8kasuxkwf3",
+      "type": "class",
+      "name": "AuthService",
+      "stereotype": "Service",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "at0dqus53mmi8",
+          "vis": "-",
+          "name": "sessions",
+          "type": "dict",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atmiyjgc133rh",
+          "vis": "-",
+          "name": "users",
+          "type": "dict",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": [
+        {
+          "id": "opfsikv5ulu1h",
+          "vis": "+",
+          "name": "authenticateWithGoogle",
+          "params": "credential: str, name: str, email: str",
+          "ret": "(str, str)",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "op9xx5uo6qw11",
+          "vis": "+",
+          "name": "checkProfile",
+          "params": "googleEmail: str, j: dict",
+          "ret": "dict",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opsit00quys2b",
+          "vis": "+",
+          "name": "roleFromId",
+          "params": "uid: str",
+          "ret": "str",
+          "isStatic": true,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opsdqeuz9byqd",
+          "vis": "+",
+          "name": "domainOk",
+          "params": "email: str",
+          "ret": "bool",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opgo44u0gwi6w",
+          "vis": "+",
+          "name": "signIn",
+          "params": "profile: dict, email: str",
+          "ret": "(str, User)",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "oprfx6mj0m329",
+          "vis": "+",
+          "name": "validateSession",
+          "params": "token: str",
+          "ret": "User",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    },
+    "eliz8niw538uz": {
+      "id": "eliz8niw538uz",
+      "type": "interface",
+      "name": "AIService",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "attrs": [],
+      "ops": [
+        {
+          "id": "ops6bmtsa44qb",
+          "vis": "+",
+          "name": "processFile",
+          "params": "f: CourseFile",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": true,
+          "doc": ""
+        },
+        {
+          "id": "op41qcg0h50n5",
+          "vis": "+",
+          "name": "summarize",
+          "params": "f: CourseFile, frm: int, to: int",
+          "ret": "Summary",
+          "isStatic": false,
+          "isAbstract": true,
+          "doc": ""
+        },
+        {
+          "id": "op0n9jcjv5elu",
+          "vis": "+",
+          "name": "translatePart",
+          "params": "f: CourseFile, frm: int, to: int",
+          "ret": "Translation",
+          "isStatic": false,
+          "isAbstract": true,
+          "doc": ""
+        },
+        {
+          "id": "ops1kuten5nlo",
+          "vis": "+",
+          "name": "translateSummary",
+          "params": "s: Summary",
+          "ret": "Translation",
+          "isStatic": false,
+          "isAbstract": true,
+          "doc": ""
+        },
+        {
+          "id": "opzai4spwbpn5",
+          "vis": "+",
+          "name": "answer",
+          "params": "f: CourseFile, q: str, history: List<ChatMessage>",
+          "ret": "str",
+          "isStatic": false,
+          "isAbstract": true,
+          "doc": ""
+        },
+        {
+          "id": "op9g7dhuc70zg",
+          "vis": "+",
+          "name": "generateQuiz",
+          "params": "f: CourseFile, n: int",
+          "ret": "Quiz",
+          "isStatic": false,
+          "isAbstract": true,
+          "doc": ""
+        },
+        {
+          "id": "op588id2t7hp0",
+          "vis": "+",
+          "name": "generateExam",
+          "params": "f: CourseFile, n: int, language: str",
+          "ret": "Exam",
+          "isStatic": false,
+          "isAbstract": true,
+          "doc": ""
+        },
+        {
+          "id": "opsr6iu3cdc1x",
+          "vis": "+",
+          "name": "verifyQuestion",
+          "params": "f: CourseFile, q: ExamQuestion",
+          "ret": "bool",
+          "isStatic": false,
+          "isAbstract": true,
+          "doc": ""
+        }
+      ]
+    },
+    "ellkeikpj45w0": {
+      "id": "ellkeikpj45w0",
+      "type": "class",
+      "name": "SpeechService",
+      "stereotype": "Service",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [],
+      "ops": [
+        {
+          "id": "op4jkyy7g4tbn",
+          "vis": "+",
+          "name": "speechToText",
+          "params": "lang: str",
+          "ret": "str",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "optpcwicw5etu",
+          "vis": "+",
+          "name": "textToSpeech",
+          "params": "text: str, lang: str",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opt8khe0novo3",
+          "vis": "+",
+          "name": "stopListening",
+          "params": "",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "oplnnhc7jl6sj",
+          "vis": "+",
+          "name": "stopSpeaking",
+          "params": "",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    },
+    "elz47bbjr6vvl": {
+      "id": "elz47bbjr6vvl",
+      "type": "class",
+      "name": "ChatMessage",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "atlhr4f410uss",
+          "vis": "-",
+          "name": "id",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at5ymue3t7ar2",
+          "vis": "-",
+          "name": "role",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atpobt1vs7lkx",
+          "vis": "-",
+          "name": "text",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atc2g00s87p8s",
+          "vis": "-",
+          "name": "createdAt",
+          "type": "date",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atkypmuq3802m",
+          "vis": "-",
+          "name": "replyTo",
+          "type": "ChatMessage",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": [
+        {
+          "id": "opgc94j2y8ci4",
+          "vis": "+",
+          "name": "quotedText",
+          "params": "n: int",
+          "ret": "str",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opsl6n3kon13f",
+          "vis": "+",
+          "name": "thread",
+          "params": "limit: int",
+          "ret": "List<ChatMessage>",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    },
+    "el2e5bm3kivtu": {
+      "id": "el2e5bm3kivtu",
+      "type": "class",
+      "name": "ExamAttempt",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "atlsgbj5ra9iz",
+          "vis": "-",
+          "name": "studentName",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atg48dllpjbj2",
+          "vis": "-",
+          "name": "email",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atskxm538p3m0",
+          "vis": "-",
+          "name": "universityId",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at8hqzt53nsjo",
+          "vis": "-",
+          "name": "answers",
+          "type": "List<str>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at1rjl1b5jrgp",
+          "vis": "-",
+          "name": "score",
+          "type": "int",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atanuzkrdjxu7",
+          "vis": "-",
+          "name": "total",
+          "type": "int",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atalsvr6ny2ct",
+          "vis": "-",
+          "name": "submittedAt",
+          "type": "date",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atcv5xsoekhwh",
+          "vis": "-",
+          "name": "tabLeaveCount",
+          "type": "int",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": [
+        {
+          "id": "op77j9sgml442",
+          "vis": "+",
+          "name": "recordTabLeave",
+          "params": "",
+          "ret": "int",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    },
+    "elf5eueqdtizy": {
+      "id": "elf5eueqdtizy",
+      "type": "note",
+      "name": "Exam mode: while a student is taking an exam attempt, all other services are blocked; leaving the page calls recordTabLeave",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null
+    },
+    "el8v691jxafe2": {
+      "id": "el8v691jxafe2",
+      "type": "class",
+      "name": "Scanner",
+      "stereotype": "Service",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "at0loe6vjg7pi",
+          "vis": "-",
+          "name": "ai",
+          "type": "AIService",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atq2ftjd351av",
+          "vis": "-",
+          "name": "db",
+          "type": "Database",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at3ymwl2y5lxl",
+          "vis": "-",
+          "name": "on_pages",
+          "type": "callable",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atg5krif7max3",
+          "vis": "-",
+          "name": "jobs",
+          "type": "dict<str, ScanJob>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": [
+        {
+          "id": "opc8qauo8cdfn",
+          "vis": "+",
+          "name": "needs",
+          "params": "texts: List<str>",
+          "ret": "List<int>",
+          "isStatic": true,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opp37gh9q1y87",
+          "vis": "+",
+          "name": "job",
+          "params": "h: str",
+          "ret": "ScanJob",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opij9kwlbldzg",
+          "vis": "+",
+          "name": "status",
+          "params": "h: str",
+          "ret": "dict",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opszi04dyp661",
+          "vis": "+",
+          "name": "register",
+          "params": "h: str, name: str, ftype: str, texts: List<str>, info: dict",
+          "ret": "ScanJob",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opybb1bxif4xb",
+          "vis": "+",
+          "name": "start",
+          "params": "h: str, name: str, ftype: str, raw: bytes, texts: List<str>, info: dict",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opcv0svpt21sy",
+          "vis": "+",
+          "name": "prioritize",
+          "params": "h: str, frm: int, to: int",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opi1fot1heg9n",
+          "vis": "+",
+          "name": "wait",
+          "params": "h: str, frm: int, to: int, timeout: int",
+          "ret": "void",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opjq23cdm9p63",
+          "vis": "+",
+          "name": "ready",
+          "params": "h: str, frm: int, to: int",
+          "ret": "bool",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    },
+    "elmmsrcionbq5": {
+      "id": "elmmsrcionbq5",
+      "type": "class",
+      "name": "ScanJob",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pkfzbd4nl4ekg",
+      "link": null,
+      "abstract": false,
+      "persistent": true,
+      "attrs": [
+        {
+          "id": "atd9c4cqxa3aa",
+          "vis": "-",
+          "name": "h",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atcueh5monwio",
+          "vis": "-",
+          "name": "name",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "ato2a3junes6w",
+          "vis": "-",
+          "name": "ftype",
+          "type": "str",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atf6qrk101vkk",
+          "vis": "-",
+          "name": "texts",
+          "type": "List<str>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at4nfosm000n2",
+          "vis": "-",
+          "name": "scan",
+          "type": "List<int>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at9lloycnw18u",
+          "vis": "-",
+          "name": "done",
+          "type": "List<int>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "atsvhmsukl2tb",
+          "vis": "-",
+          "name": "failed",
+          "type": "List<int>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at8jkxklbvqz2",
+          "vis": "-",
+          "name": "pending",
+          "type": "List<int>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at11jko5hmu3z",
+          "vis": "-",
+          "name": "tries",
+          "type": "dict<int, int>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at0grk9wa8np5",
+          "vis": "-",
+          "name": "inflight",
+          "type": "Set<int>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at4n2cq30w7ya",
+          "vis": "-",
+          "name": "solo",
+          "type": "Set<int>",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "at53uj2un2fv6",
+          "vis": "-",
+          "name": "size",
+          "type": "int",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "athe6dmc0wb26",
+          "vis": "-",
+          "name": "blob",
+          "type": "bytes",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        },
+        {
+          "id": "att6te240vmwm",
+          "vis": "-",
+          "name": "workers",
+          "type": "int",
+          "mult": "",
+          "def": "",
+          "isStatic": false,
+          "pk": false,
+          "unique": false
+        }
+      ],
+      "ops": [
+        {
+          "id": "opdyn221tlflv",
+          "vis": "+",
+          "name": "running",
+          "params": "",
+          "ret": "bool",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "op0u26w41xbbi",
+          "vis": "+",
+          "name": "status",
+          "params": "",
+          "ret": "dict",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        },
+        {
+          "id": "opxg9c7ccmzxy",
+          "vis": "+",
+          "name": "ready",
+          "params": "frm: int, to: int",
+          "ret": "bool",
+          "isStatic": false,
+          "isAbstract": false,
+          "doc": ""
+        }
+      ]
+    }
+  },
+  "relations": {
+    "rlehnz3bu5cai": {
+      "id": "rlehnz3bu5cai",
+      "type": "directed",
+      "src": "eloibf9ucupyj",
+      "tgt": "elyskz9nfyd57",
+      "name": "uploads",
+      "srcMult": "1",
+      "tgtMult": "0..*",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rle84o0w45jgh": {
+      "id": "rle84o0w45jgh",
+      "type": "directed",
+      "src": "el1qipj9to5if",
+      "tgt": "elyskz9nfyd57",
+      "name": "uploads",
+      "srcMult": "1",
+      "tgtMult": "0..*",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlbx2pavdceab": {
+      "id": "rlbx2pavdceab",
+      "type": "composition",
+      "src": "el7m1744fayok",
+      "tgt": "elyskz9nfyd57",
+      "name": "contains",
+      "srcMult": "1..*",
+      "tgtMult": "1",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl1loawl1q2en": {
+      "id": "rl1loawl1q2en",
+      "type": "association",
+      "src": "elyskz9nfyd57",
+      "tgt": "el3pfea40mej2",
+      "name": "summarized into",
+      "srcMult": "1",
+      "tgtMult": "0..*",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl4s7xx3dwvc1": {
+      "id": "rl4s7xx3dwvc1",
+      "type": "association",
+      "src": "elyskz9nfyd57",
+      "tgt": "elxlgr553umq8",
+      "name": "basedOn",
+      "srcMult": "1",
+      "tgtMult": "0..*",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlp44cjtd08zv": {
+      "id": "rlp44cjtd08zv",
+      "type": "composition",
+      "src": "el4rdb1afxke4",
+      "tgt": "elxlgr553umq8",
+      "name": "contains",
+      "srcMult": "5..10",
+      "tgtMult": "1",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlgljdtlinu4p": {
+      "id": "rlgljdtlinu4p",
+      "type": "directed",
+      "src": "eloibf9ucupyj",
+      "tgt": "elwe6w2qak2z7",
+      "name": "prepares",
+      "srcMult": "1",
+      "tgtMult": "0..*",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl3e7bekrsacs": {
+      "id": "rl3e7bekrsacs",
+      "type": "composition",
+      "src": "elbe2tj8yoj7m",
+      "tgt": "elwe6w2qak2z7",
+      "name": "contains",
+      "srcMult": "0..*",
+      "tgtMult": "1",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rla808o95trbs": {
+      "id": "rla808o95trbs",
+      "type": "generalization",
+      "src": "el1qipj9to5if",
+      "tgt": "elpc4r8n09mte",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlbbrwfi8tt7h": {
+      "id": "rlbbrwfi8tt7h",
+      "type": "generalization",
+      "src": "eloibf9ucupyj",
+      "tgt": "elpc4r8n09mte",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlemg32qju09u": {
+      "id": "rlemg32qju09u",
+      "type": "generalization",
+      "src": "elbe2tj8yoj7m",
+      "tgt": "el4rdb1afxke4",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlxsilyzyyiww": {
+      "id": "rlxsilyzyyiww",
+      "type": "association",
+      "src": "elyskz9nfyd57",
+      "tgt": "el6o5dxjcx6lq",
+      "name": "part translated",
+      "srcMult": "1",
+      "tgtMult": "0..*",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rljorvhb8mj0d": {
+      "id": "rljorvhb8mj0d",
+      "type": "dependency",
+      "src": "els8kasuxkwf3",
+      "tgt": "elpc4r8n09mte",
+      "name": "verifies",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl60rwlm58xi9": {
+      "id": "rl60rwlm58xi9",
+      "type": "dependency",
+      "src": "eliz8niw538uz",
+      "tgt": "elyskz9nfyd57",
+      "name": "worksOn",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlro3n4zl9a6z": {
+      "id": "rlro3n4zl9a6z",
+      "type": "realization",
+      "src": "el18osq70fqbe",
+      "tgt": "eliz8niw538uz",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlw2w3own6fv8": {
+      "id": "rlw2w3own6fv8",
+      "type": "dependency",
+      "src": "el1qipj9to5if",
+      "tgt": "ellkeikpj45w0",
+      "name": "uses",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl9sukk579y40": {
+      "id": "rl9sukk579y40",
+      "type": "directed",
+      "src": "elz47bbjr6vvl",
+      "tgt": "elz47bbjr6vvl",
+      "name": "replies to",
+      "srcMult": "0..*",
+      "tgtMult": "0..1",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlbgvdxs1b6bu": {
+      "id": "rlbgvdxs1b6bu",
+      "type": "directed",
+      "src": "el1qipj9to5if",
+      "tgt": "elz47bbjr6vvl",
+      "name": "sends",
+      "srcMult": "1",
+      "tgtMult": "0..*",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlev1ckumty4l": {
+      "id": "rlev1ckumty4l",
+      "type": "noteLink",
+      "src": "el1qipj9to5if",
+      "tgt": "elf5eueqdtizy",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlwek8b6ly7fw": {
+      "id": "rlwek8b6ly7fw",
+      "type": "directed",
+      "src": "el1qipj9to5if",
+      "tgt": "el2e5bm3kivtu",
+      "name": "takes",
+      "srcMult": "1",
+      "tgtMult": "0..*",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl501jeqn2z6q": {
+      "id": "rl501jeqn2z6q",
+      "type": "composition",
+      "src": "el2e5bm3kivtu",
+      "tgt": "elwe6w2qak2z7",
+      "name": "records",
+      "srcMult": "0..*",
+      "tgtMult": "1",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlay1lif2kugh": {
+      "id": "rlay1lif2kugh",
+      "type": "dependency",
+      "src": "el8v691jxafe2",
+      "tgt": "eliz8niw538uz",
+      "name": "uses",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlfma43y1m1fk": {
+      "id": "rlfma43y1m1fk",
+      "type": "directed",
+      "src": "el8v691jxafe2",
+      "tgt": "elyskz9nfyd57",
+      "name": "reads",
+      "srcMult": "0..1",
+      "tgtMult": "1",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlexambasedon01": {
+      "id": "rlexambasedon01",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "type": "directed",
+      "src": "elwe6w2qak2z7",
+      "tgt": "elyskz9nfyd57",
+      "name": "basedOn",
+      "srcMult": "0..*",
+      "tgtMult": "1"
+    },
+    "rlsumtransl0001": {
+      "id": "rlsumtransl0001",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "type": "association",
+      "src": "el3pfea40mej2",
+      "tgt": "el6o5dxjcx6lq",
+      "name": "translated into",
+      "srcMult": "1",
+      "tgtMult": "0..*"
+    },
+    "rl3suql8n2g80": {
+      "id": "rl3suql8n2g80",
+      "type": "composition",
+      "src": "elmmsrcionbq5",
+      "tgt": "el8v691jxafe2",
+      "name": "manages",
+      "srcMult": "0..*",
+      "tgtMult": "1",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    }
+  }
+}

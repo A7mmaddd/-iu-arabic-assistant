@@ -1,0 +1,1636 @@
+{
+  "format": "blueline-uml",
+  "version": 1,
+  "name": "Untitled model",
+  "author": "",
+  "modelVersion": "1.0",
+  "doc": "",
+  "rootId": "pklm0z71kaken",
+  "packages": {
+    "pklm0z71kaken": {
+      "id": "pklm0z71kaken",
+      "name": "Untitled model",
+      "parentId": null,
+      "doc": ""
+    }
+  },
+  "diagrams": {
+    "dglxir7kkaken": {
+      "id": "dglxir7kkaken",
+      "kind": "class",
+      "name": "Class diagram",
+      "pkgId": "pklm0z71kaken",
+      "owner": null,
+      "doc": "",
+      "nodes": [],
+      "links": []
+    },
+    "dglozb0ykanmi": {
+      "id": "dglozb0ykanmi",
+      "kind": "usecase",
+      "name": "Use case diagram",
+      "pkgId": "pklm0z71kaken",
+      "owner": null,
+      "doc": "",
+      "nodes": [
+        {
+          "id": "ndwi81cc6f6hu",
+          "el": "elfq43orrf6hu",
+          "x": 280,
+          "y": -360,
+          "w": 980,
+          "h": 2550
+        },
+        {
+          "id": "nduzeo3v3b4rn",
+          "el": "elb9u3livb4rn",
+          "x": -80,
+          "y": 100,
+          "w": 60,
+          "h": 96
+        },
+        {
+          "id": "ndqa02u2dbjtm",
+          "el": "elx2e48ljbjtm",
+          "x": 100,
+          "y": 840,
+          "w": 60,
+          "h": 96
+        },
+        {
+          "id": "ndb31osn0c8lc",
+          "el": "elqack7wzc8lc",
+          "x": 110,
+          "y": 1500,
+          "w": 60,
+          "h": 96
+        },
+        {
+          "id": "ndw8d9q8yg5pw",
+          "el": "elree5m1sg5pw",
+          "x": 340,
+          "y": -310,
+          "w": 200,
+          "h": 64
+        },
+        {
+          "id": "ndgppnip0i5om",
+          "el": "elojxcz1oi5om",
+          "x": 1310,
+          "y": -340,
+          "w": 60,
+          "h": 96
+        },
+        {
+          "id": "ndy3kmve6oz33",
+          "el": "elcmu6uw3oz33",
+          "x": 435,
+          "y": -160,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "nd193oa6jp3dt",
+          "el": "elg671leqp3dt",
+          "x": 435,
+          "y": -30,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndxig05arpjmr",
+          "el": "elo53i2enpjmr",
+          "x": 435,
+          "y": 80,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndipt9di7q399",
+          "el": "el2tdbmh7q399",
+          "x": 435,
+          "y": 301,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndy0k4smkqcrl",
+          "el": "el6pw6n5mqcrl",
+          "x": 915,
+          "y": 139,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndsq6dynbqv1m",
+          "el": "el4qgueicqv1m",
+          "x": 915,
+          "y": 212,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndt57845kt29g",
+          "el": "elotipv9dt29g",
+          "x": 435,
+          "y": 545,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndy4nqvw2tl5z",
+          "el": "elv9b4mghtl5z",
+          "x": 915,
+          "y": 520,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "nduuk23sjtmcr",
+          "el": "el7tsnds8tmcr",
+          "x": 915,
+          "y": 605,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndw2ur2nkvftc",
+          "el": "elczfv52mvftc",
+          "x": 420,
+          "y": 1140,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "nd5nzn3w7vsw7",
+          "el": "elayt0r5cvsw7",
+          "x": 730,
+          "y": 1090,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "nd214iedevuor",
+          "el": "elmityi5mvuor",
+          "x": 740,
+          "y": 1170,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndm3dfr9ex79u",
+          "el": "elihh70zhx79u",
+          "x": 435,
+          "y": 1296,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "nd5zkdj2mxazj",
+          "el": "elgu7dg4zxazj",
+          "x": 435,
+          "y": 1556,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndiswef0dy58c",
+          "el": "el4air8kdy58c",
+          "x": 930,
+          "y": 1530,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "nd4rpcpftyb8o",
+          "el": "eli53jvwgyb8o",
+          "x": 915,
+          "y": 1612,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndexpin5pywru",
+          "el": "elfywrh23ssia",
+          "x": 915,
+          "y": 285,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndnhrklg6phbh",
+          "el": "elnvc2iib905w",
+          "x": 915,
+          "y": 358,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "nd5myixq0tnkv",
+          "el": "elblre8nf3e7q",
+          "x": 915,
+          "y": 430,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "nd3yrl64fy1y8",
+          "el": "eltmrgb5i2h86",
+          "x": 435,
+          "y": 922,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "nd5i9ln9gowjj",
+          "el": "el11u0er3h75o",
+          "x": 915,
+          "y": 886,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "nd2w025639rzs",
+          "el": "elnqn9nadz9rr",
+          "x": 915,
+          "y": 966,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "nd8xpxkeneadq",
+          "el": "elt0hvuwggm7m",
+          "x": 920,
+          "y": 1290,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "nd1bweskqzoo0",
+          "el": "elvldc31nyy68",
+          "x": 435,
+          "y": 1386,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndemz49jwlz4e",
+          "el": "elo98v5rni5fc",
+          "x": 915,
+          "y": 1371,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndm7mw3k2amgm",
+          "el": "el21r4bjkpgcm",
+          "x": 435,
+          "y": 1783,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndha2gut44wg1",
+          "el": "el690rj8s0bh4",
+          "x": 930,
+          "y": 1770,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndd7ljho2400i",
+          "el": "el25vpu4ltj1a",
+          "x": 915,
+          "y": 1845,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndlkp59d87qy2",
+          "el": "ely8avx4vjo86",
+          "x": 430,
+          "y": 1900,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndgw956dzr6gt",
+          "el": "eleddaqf5xetl",
+          "x": 435,
+          "y": 2024,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "nde20blfwwc88",
+          "el": "elrhfgnztbz51",
+          "x": 780,
+          "y": 1980,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndpunvop0gk1i",
+          "el": "el2aqc1gzjzlb",
+          "x": 790,
+          "y": 2070,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndcf10epf91dh",
+          "el": "elujzde8gxd6n",
+          "x": 915,
+          "y": -230,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "nd8ht9lgmxg9e",
+          "el": "elodzdoc9is0j",
+          "x": 915,
+          "y": -160,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndlpft75v2seh",
+          "el": "eldn581u33xtp",
+          "x": 915,
+          "y": 25,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndvw53efr4edt",
+          "el": "el60kvj50ce9u",
+          "x": 435,
+          "y": 650,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndnsipzz5fk2z",
+          "el": "el2sywb3wkh5d",
+          "x": 330,
+          "y": 740,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndfljooa5lqsa",
+          "el": "el9ri19r0wyoj",
+          "x": 1040,
+          "y": 1170,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndzzzg4zdmen2",
+          "el": "elj08xui6d39z",
+          "x": 915,
+          "y": 1450,
+          "w": 190,
+          "h": 64
+        },
+        {
+          "id": "ndenyjqwx4hh5",
+          "el": "elkhvdgaj8gxb",
+          "x": 915,
+          "y": 1690,
+          "w": 190,
+          "h": 64
+        }
+      ],
+      "links": [
+        {
+          "id": "lnbewr96ode50",
+          "rel": "rl4c2buqide50",
+          "style": "direct"
+        },
+        {
+          "id": "lnbgojvfxdyss",
+          "rel": "rl90khb3xdyss",
+          "style": "direct"
+        },
+        {
+          "id": "lndbwogsoim6c",
+          "rel": "rl7yq5kgeim6c",
+          "style": "direct"
+        },
+        {
+          "id": "lnhqf0k1wqrcc",
+          "rel": "rlas9jy8uqrcc",
+          "style": "direct"
+        },
+        {
+          "id": "lndbhz8ovr9lc",
+          "rel": "rls83vyiar9lc",
+          "style": "direct"
+        },
+        {
+          "id": "ln8zourv0ruck",
+          "rel": "rlwkg1lf7ruck",
+          "style": "direct"
+        },
+        {
+          "id": "ln8b004unrw9x",
+          "rel": "rlctbsycrrw9x",
+          "style": "direct"
+        },
+        {
+          "id": "lno0upy4wrxvk",
+          "rel": "rlshd5ro2rxvk",
+          "style": "direct"
+        },
+        {
+          "id": "ln52xxx3it9c4",
+          "rel": "rltet064pt9c4",
+          "style": "direct"
+        },
+        {
+          "id": "lnjcvce80u752",
+          "rel": "rlrlt91c7u752",
+          "style": "direct"
+        },
+        {
+          "id": "lnuwzmd7ku7xt",
+          "rel": "rlkg9lbyuu7xt",
+          "style": "direct"
+        },
+        {
+          "id": "ln3lojr8mvmwl",
+          "rel": "rlxl681mevmwl",
+          "style": "direct"
+        },
+        {
+          "id": "lnbxar3tpvntr",
+          "rel": "rlh81irvsvntr",
+          "style": "direct"
+        },
+        {
+          "id": "lnrnluf1vwpb5",
+          "rel": "rlcrhh1g7wpb5",
+          "style": "direct"
+        },
+        {
+          "id": "lna8qei5cwq4p",
+          "rel": "rldbds39wwq4p",
+          "style": "direct"
+        },
+        {
+          "id": "ln3rmwtl5xicj",
+          "rel": "rl476b1p0xicj",
+          "style": "direct"
+        },
+        {
+          "id": "lnzgrnonmytsx",
+          "rel": "rlh7hl5ojytsx",
+          "style": "direct"
+        },
+        {
+          "id": "lnpor88c2yvw5",
+          "rel": "rlonxnl7pyvw5",
+          "style": "direct"
+        },
+        {
+          "id": "lnebmbu1w2wwz",
+          "rel": "rlnyvxl2s2wwz",
+          "style": "direct"
+        },
+        {
+          "id": "lnebsifzy59rl",
+          "rel": "rlg9rbjb959rl",
+          "style": "direct"
+        },
+        {
+          "id": "lnooibpiz30qi",
+          "rel": "rldcc31qwaxps",
+          "style": "direct"
+        },
+        {
+          "id": "ln1y4zyi7nw38",
+          "rel": "rlnrw8drrz62w",
+          "style": "direct"
+        },
+        {
+          "id": "lnqd8zhmxyj8l",
+          "rel": "rl9alloftck70",
+          "style": "direct"
+        },
+        {
+          "id": "lnwkgnjg8b37z",
+          "rel": "rlj4fyhvjn7qp",
+          "style": "direct"
+        },
+        {
+          "id": "ln6ne23tbgoti",
+          "rel": "rlasbvziatdlq",
+          "style": "direct"
+        },
+        {
+          "id": "lnc3vwq2mjmkw",
+          "rel": "rl2475auc601g",
+          "style": "direct"
+        },
+        {
+          "id": "lnxfd7toy0sc3",
+          "rel": "rl6ccsygjcbry",
+          "style": "direct"
+        },
+        {
+          "id": "ln6yh16t68o77",
+          "rel": "rlhbmtwgzrf43",
+          "style": "direct"
+        },
+        {
+          "id": "lnh9t105ncogt",
+          "rel": "rl2amwv1xf7t5",
+          "style": "direct"
+        },
+        {
+          "id": "lns6seipx11xj",
+          "rel": "rl3neapuaxhd7",
+          "style": "direct"
+        },
+        {
+          "id": "ln09noaxuu9hi",
+          "rel": "rlpnrjtqb3v20",
+          "style": "direct"
+        },
+        {
+          "id": "lny51nj227h46",
+          "rel": "rl03rbn3rqowv",
+          "style": "direct"
+        },
+        {
+          "id": "lnzhymxngfczo",
+          "rel": "rlclwf3jykhhr",
+          "style": "direct"
+        },
+        {
+          "id": "lnwnm1wqsi2ax",
+          "rel": "rle5xa0vps8nw",
+          "style": "direct"
+        },
+        {
+          "id": "lnbgfw4heteo1",
+          "rel": "rlqhvudrf2llh",
+          "style": "direct"
+        },
+        {
+          "id": "lnxakl6m2br61",
+          "rel": "rlhztdivdhu3s",
+          "style": "direct"
+        },
+        {
+          "id": "lnxo2bkdl21fl",
+          "rel": "rlug7c81ztfmx",
+          "style": "direct"
+        },
+        {
+          "id": "ln7bn7xj8b7tf",
+          "rel": "rl344tfjgvq4k",
+          "style": "direct"
+        },
+        {
+          "id": "lnmpzom75wbbr",
+          "rel": "rlq7xkwo886vo",
+          "style": "direct"
+        },
+        {
+          "id": "ln4mvn4a4wfhy",
+          "rel": "rl4qmw2wxfogo",
+          "style": "direct"
+        },
+        {
+          "id": "lnkibj3j4wj99",
+          "rel": "rlm4l1vfz3zfk",
+          "style": "direct"
+        },
+        {
+          "id": "lnns6puq80idw",
+          "rel": "rlibag7i1mnbq",
+          "style": "direct"
+        },
+        {
+          "id": "lnlajlj4h9du7",
+          "rel": "rl3706i8j76b2",
+          "style": "direct"
+        },
+        {
+          "id": "ln629be2u66mr",
+          "rel": "rl794g9dpmrcg",
+          "style": "direct"
+        },
+        {
+          "id": "lni0hz2uep1en",
+          "rel": "rl26846p7q9m2",
+          "style": "direct"
+        },
+        {
+          "id": "ln5kok16zv0mw",
+          "rel": "rlthjxjqi3ogz",
+          "style": "direct"
+        },
+        {
+          "id": "ln7s6ehogfqrc",
+          "rel": "rlufxbv932byv",
+          "style": "direct"
+        }
+      ]
+    },
+    "dg2scg6p4oar6": {
+      "id": "dg2scg6p4oar6",
+      "kind": "sequence",
+      "name": "Use case 1",
+      "pkgId": "pklm0z71kaken",
+      "owner": null,
+      "doc": "",
+      "nodes": [],
+      "links": []
+    }
+  },
+  "elements": {
+    "elb9u3livb4rn": {
+      "id": "elb9u3livb4rn",
+      "type": "actor",
+      "name": "User",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elx2e48ljbjtm": {
+      "id": "elx2e48ljbjtm",
+      "type": "actor",
+      "name": "Student",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elqack7wzc8lc": {
+      "id": "elqack7wzc8lc",
+      "type": "actor",
+      "name": "Instructor",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elfq43orrf6hu": {
+      "id": "elfq43orrf6hu",
+      "type": "boundary",
+      "name": "IU Arabic Courses Assistant",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elree5m1sg5pw": {
+      "id": "elree5m1sg5pw",
+      "type": "usecase",
+      "name": "Register / Login with Google",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elojxcz1oi5om": {
+      "id": "elojxcz1oi5om",
+      "type": "actor",
+      "name": "Google Account",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elcmu6uw3oz33": {
+      "id": "elcmu6uw3oz33",
+      "type": "usecase",
+      "name": "Summarize Content",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elg671leqp3dt": {
+      "id": "elg671leqp3dt",
+      "type": "usecase",
+      "name": "Translate Summary",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elo53i2enpjmr": {
+      "id": "elo53i2enpjmr",
+      "type": "usecase",
+      "name": "Translate Selected Part",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "el2tdbmh7q399": {
+      "id": "el2tdbmh7q399",
+      "type": "usecase",
+      "name": "Ask AI Tutor",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "el6pw6n5mqcrl": {
+      "id": "el6pw6n5mqcrl",
+      "type": "usecase",
+      "name": "Answer Using Uploaded File Only",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "el4qgueicqv1m": {
+      "id": "el4qgueicqv1m",
+      "type": "usecase",
+      "name": "Reject Unrelated Question",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elotipv9dt29g": {
+      "id": "elotipv9dt29g",
+      "type": "usecase",
+      "name": "Take Quiz",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elv9b4mghtl5z": {
+      "id": "elv9b4mghtl5z",
+      "type": "usecase",
+      "name": "Generate Quiz (5–10 MCQs)",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "el7tsnds8tmcr": {
+      "id": "el7tsnds8tmcr",
+      "type": "usecase",
+      "name": "Show Correct Answer & Explanation",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elczfv52mvftc": {
+      "id": "elczfv52mvftc",
+      "type": "usecase",
+      "name": "Upload Course File",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elayt0r5cvsw7": {
+      "id": "elayt0r5cvsw7",
+      "type": "usecase",
+      "name": "Validate File Type & Size (≤ 300 MB)",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elmityi5mvuor": {
+      "id": "elmityi5mvuor",
+      "type": "usecase",
+      "name": "Analyze Whole File Content",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elihh70zhx79u": {
+      "id": "elihh70zhx79u",
+      "type": "usecase",
+      "name": "Generate Exam Questions",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elgu7dg4zxazj": {
+      "id": "elgu7dg4zxazj",
+      "type": "usecase",
+      "name": "Review Exam Questions",
+      "stereotype": "",
+      "doc": "Edit / Delete only while the exam is not published",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "el4air8kdy58c": {
+      "id": "el4air8kdy58c",
+      "type": "usecase",
+      "name": "Edit Question & Options",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "eli53jvwgyb8o": {
+      "id": "eli53jvwgyb8o",
+      "type": "usecase",
+      "name": "Delete Question",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elfywrh23ssia": {
+      "id": "elfywrh23ssia",
+      "type": "usecase",
+      "name": "Ask by Voice",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elnvc2iib905w": {
+      "id": "elnvc2iib905w",
+      "type": "usecase",
+      "name": "Listen to Answer (Audio)",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elblre8nf3e7q": {
+      "id": "elblre8nf3e7q",
+      "type": "usecase",
+      "name": "Reply to an AI Answer (follow-up / ask to edit)",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "eltmrgb5i2h86": {
+      "id": "eltmrgb5i2h86",
+      "type": "usecase",
+      "name": "Take Published Exam",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "el11u0er3h75o": {
+      "id": "el11u0er3h75o",
+      "type": "usecase",
+      "name": "Validate Exam Code & Single Attempt",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elnqn9nadz9rr": {
+      "id": "elnqn9nadz9rr",
+      "type": "usecase",
+      "name": "Exam Mode: Block Other Features & Track Tab Leaves",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elt0hvuwggm7m": {
+      "id": "elt0hvuwggm7m",
+      "type": "usecase",
+      "name": "Choose Exam Language (Arabic / English)",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elvldc31nyy68": {
+      "id": "elvldc31nyy68",
+      "type": "usecase",
+      "name": "Add Own Question",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elo98v5rni5fc": {
+      "id": "elo98v5rni5fc",
+      "type": "usecase",
+      "name": "Verify Answer Exists in Course File",
+      "stereotype": "",
+      "doc": "Verification is a warning, not a block: the instructor can still keep the question",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "el21r4bjkpgcm": {
+      "id": "el21r4bjkpgcm",
+      "type": "usecase",
+      "name": "Publish Exam",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "el690rj8s0bh4": {
+      "id": "el690rj8s0bh4",
+      "type": "usecase",
+      "name": "Generate Exam Code",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "el25vpu4ltj1a": {
+      "id": "el25vpu4ltj1a",
+      "type": "usecase",
+      "name": "Lock Exam Questions",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "ely8avx4vjo86": {
+      "id": "ely8avx4vjo86",
+      "type": "usecase",
+      "name": "Print / Copy Exam",
+      "stereotype": "",
+      "doc": "Student version (no answers) or answer-key version",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "eleddaqf5xetl": {
+      "id": "eleddaqf5xetl",
+      "type": "usecase",
+      "name": "View Exam Results",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elrhfgnztbz51": {
+      "id": "elrhfgnztbz51",
+      "type": "usecase",
+      "name": "Show Most-Missed Questions",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "el2aqc1gzjzlb": {
+      "id": "el2aqc1gzjzlb",
+      "type": "usecase",
+      "name": "Show Tab-Leave Count per Student",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elujzde8gxd6n": {
+      "id": "elujzde8gxd6n",
+      "type": "usecase",
+      "name": "Complete Profile (first login)",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elodzdoc9is0j": {
+      "id": "elodzdoc9is0j",
+      "type": "usecase",
+      "name": "Request New Summary",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "eldn581u33xtp": {
+      "id": "eldn581u33xtp",
+      "type": "usecase",
+      "name": "Request New Translation",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "el60kvj50ce9u": {
+      "id": "el60kvj50ce9u",
+      "type": "usecase",
+      "name": "Delete File",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "el2sywb3wkh5d": {
+      "id": "el2sywb3wkh5d",
+      "type": "usecase",
+      "name": "View Guide (How to use)",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "el9ri19r0wyoj": {
+      "id": "el9ri19r0wyoj",
+      "type": "usecase",
+      "name": "Read Scanned Pages",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elj08xui6d39z": {
+      "id": "elj08xui6d39z",
+      "type": "usecase",
+      "name": "Write Question in Arabic",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    },
+    "elkhvdgaj8gxb": {
+      "id": "elkhvdgaj8gxb",
+      "type": "usecase",
+      "name": "View Arabic Translation (English exam)",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pklm0z71kaken",
+      "link": null
+    }
+  },
+  "relations": {
+    "rl4c2buqide50": {
+      "id": "rl4c2buqide50",
+      "type": "generalization",
+      "src": "elqack7wzc8lc",
+      "tgt": "elb9u3livb4rn",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl90khb3xdyss": {
+      "id": "rl90khb3xdyss",
+      "type": "generalization",
+      "src": "elx2e48ljbjtm",
+      "tgt": "elb9u3livb4rn",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl7yq5kgeim6c": {
+      "id": "rl7yq5kgeim6c",
+      "type": "association",
+      "src": "elojxcz1oi5om",
+      "tgt": "elree5m1sg5pw",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlas9jy8uqrcc": {
+      "id": "rlas9jy8uqrcc",
+      "type": "include",
+      "src": "el2tdbmh7q399",
+      "tgt": "el6pw6n5mqcrl",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rls83vyiar9lc": {
+      "id": "rls83vyiar9lc",
+      "type": "extend",
+      "src": "el4qgueicqv1m",
+      "tgt": "el2tdbmh7q399",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlwkg1lf7ruck": {
+      "id": "rlwkg1lf7ruck",
+      "type": "association",
+      "src": "elb9u3livb4rn",
+      "tgt": "elg671leqp3dt",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlctbsycrrw9x": {
+      "id": "rlctbsycrrw9x",
+      "type": "association",
+      "src": "elb9u3livb4rn",
+      "tgt": "elo53i2enpjmr",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlshd5ro2rxvk": {
+      "id": "rlshd5ro2rxvk",
+      "type": "association",
+      "src": "elb9u3livb4rn",
+      "tgt": "el2tdbmh7q399",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rltet064pt9c4": {
+      "id": "rltet064pt9c4",
+      "type": "association",
+      "src": "elb9u3livb4rn",
+      "tgt": "elotipv9dt29g",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlrlt91c7u752": {
+      "id": "rlrlt91c7u752",
+      "type": "include",
+      "src": "elotipv9dt29g",
+      "tgt": "elv9b4mghtl5z",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlkg9lbyuu7xt": {
+      "id": "rlkg9lbyuu7xt",
+      "type": "include",
+      "src": "elotipv9dt29g",
+      "tgt": "el7tsnds8tmcr",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlxl681mevmwl": {
+      "id": "rlxl681mevmwl",
+      "type": "association",
+      "src": "elx2e48ljbjtm",
+      "tgt": "elczfv52mvftc",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlh81irvsvntr": {
+      "id": "rlh81irvsvntr",
+      "type": "association",
+      "src": "elqack7wzc8lc",
+      "tgt": "elczfv52mvftc",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlcrhh1g7wpb5": {
+      "id": "rlcrhh1g7wpb5",
+      "type": "include",
+      "src": "elczfv52mvftc",
+      "tgt": "elayt0r5cvsw7",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rldbds39wwq4p": {
+      "id": "rldbds39wwq4p",
+      "type": "include",
+      "src": "elczfv52mvftc",
+      "tgt": "elmityi5mvuor",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl476b1p0xicj": {
+      "id": "rl476b1p0xicj",
+      "type": "association",
+      "src": "elqack7wzc8lc",
+      "tgt": "elihh70zhx79u",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlh7hl5ojytsx": {
+      "id": "rlh7hl5ojytsx",
+      "type": "extend",
+      "src": "el4air8kdy58c",
+      "tgt": "elgu7dg4zxazj",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlonxnl7pyvw5": {
+      "id": "rlonxnl7pyvw5",
+      "type": "extend",
+      "src": "eli53jvwgyb8o",
+      "tgt": "elgu7dg4zxazj",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlnyvxl2s2wwz": {
+      "id": "rlnyvxl2s2wwz",
+      "type": "association",
+      "src": "elqack7wzc8lc",
+      "tgt": "elgu7dg4zxazj",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlg9rbjb959rl": {
+      "id": "rlg9rbjb959rl",
+      "type": "association",
+      "src": "elb9u3livb4rn",
+      "tgt": "elree5m1sg5pw",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rldcc31qwaxps": {
+      "id": "rldcc31qwaxps",
+      "type": "extend",
+      "src": "elfywrh23ssia",
+      "tgt": "el2tdbmh7q399",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlnrw8drrz62w": {
+      "id": "rlnrw8drrz62w",
+      "type": "extend",
+      "src": "elnvc2iib905w",
+      "tgt": "el2tdbmh7q399",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl9alloftck70": {
+      "id": "rl9alloftck70",
+      "type": "extend",
+      "src": "elblre8nf3e7q",
+      "tgt": "el2tdbmh7q399",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlj4fyhvjn7qp": {
+      "id": "rlj4fyhvjn7qp",
+      "type": "association",
+      "src": "elx2e48ljbjtm",
+      "tgt": "eltmrgb5i2h86",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlasbvziatdlq": {
+      "id": "rlasbvziatdlq",
+      "type": "include",
+      "src": "eltmrgb5i2h86",
+      "tgt": "el7tsnds8tmcr",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl2475auc601g": {
+      "id": "rl2475auc601g",
+      "type": "include",
+      "src": "eltmrgb5i2h86",
+      "tgt": "el11u0er3h75o",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl6ccsygjcbry": {
+      "id": "rl6ccsygjcbry",
+      "type": "include",
+      "src": "eltmrgb5i2h86",
+      "tgt": "elnqn9nadz9rr",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlhbmtwgzrf43": {
+      "id": "rlhbmtwgzrf43",
+      "type": "include",
+      "src": "elihh70zhx79u",
+      "tgt": "elt0hvuwggm7m",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl2amwv1xf7t5": {
+      "id": "rl2amwv1xf7t5",
+      "type": "association",
+      "src": "elqack7wzc8lc",
+      "tgt": "elvldc31nyy68",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl3neapuaxhd7": {
+      "id": "rl3neapuaxhd7",
+      "type": "include",
+      "src": "elvldc31nyy68",
+      "tgt": "elo98v5rni5fc",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlpnrjtqb3v20": {
+      "id": "rlpnrjtqb3v20",
+      "type": "association",
+      "src": "elqack7wzc8lc",
+      "tgt": "el21r4bjkpgcm",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl03rbn3rqowv": {
+      "id": "rl03rbn3rqowv",
+      "type": "include",
+      "src": "el21r4bjkpgcm",
+      "tgt": "el690rj8s0bh4",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlclwf3jykhhr": {
+      "id": "rlclwf3jykhhr",
+      "type": "include",
+      "src": "el21r4bjkpgcm",
+      "tgt": "el25vpu4ltj1a",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rle5xa0vps8nw": {
+      "id": "rle5xa0vps8nw",
+      "type": "association",
+      "src": "elqack7wzc8lc",
+      "tgt": "ely8avx4vjo86",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlqhvudrf2llh": {
+      "id": "rlqhvudrf2llh",
+      "type": "association",
+      "src": "elqack7wzc8lc",
+      "tgt": "eleddaqf5xetl",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlhztdivdhu3s": {
+      "id": "rlhztdivdhu3s",
+      "type": "include",
+      "src": "eleddaqf5xetl",
+      "tgt": "elrhfgnztbz51",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlug7c81ztfmx": {
+      "id": "rlug7c81ztfmx",
+      "type": "include",
+      "src": "eleddaqf5xetl",
+      "tgt": "el2aqc1gzjzlb",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl344tfjgvq4k": {
+      "id": "rl344tfjgvq4k",
+      "type": "association",
+      "src": "elb9u3livb4rn",
+      "tgt": "elcmu6uw3oz33",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlq7xkwo886vo": {
+      "id": "rlq7xkwo886vo",
+      "type": "association",
+      "src": "elb9u3livb4rn",
+      "tgt": "el60kvj50ce9u",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl4qmw2wxfogo": {
+      "id": "rl4qmw2wxfogo",
+      "type": "association",
+      "src": "elb9u3livb4rn",
+      "tgt": "el2sywb3wkh5d",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlm4l1vfz3zfk": {
+      "id": "rlm4l1vfz3zfk",
+      "type": "include",
+      "src": "elree5m1sg5pw",
+      "tgt": "elujzde8gxd6n",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlibag7i1mnbq": {
+      "id": "rlibag7i1mnbq",
+      "type": "extend",
+      "src": "elodzdoc9is0j",
+      "tgt": "elcmu6uw3oz33",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl3706i8j76b2": {
+      "id": "rl3706i8j76b2",
+      "type": "extend",
+      "src": "eldn581u33xtp",
+      "tgt": "elg671leqp3dt",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl794g9dpmrcg": {
+      "id": "rl794g9dpmrcg",
+      "type": "extend",
+      "src": "eldn581u33xtp",
+      "tgt": "elo53i2enpjmr",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rl26846p7q9m2": {
+      "id": "rl26846p7q9m2",
+      "type": "extend",
+      "src": "el9ri19r0wyoj",
+      "tgt": "elmityi5mvuor",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlthjxjqi3ogz": {
+      "id": "rlthjxjqi3ogz",
+      "type": "extend",
+      "src": "elj08xui6d39z",
+      "tgt": "elvldc31nyy68",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    },
+    "rlufxbv932byv": {
+      "id": "rlufxbv932byv",
+      "type": "extend",
+      "src": "elkhvdgaj8gxb",
+      "tgt": "elgu7dg4zxazj",
+      "name": "",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": ""
+    }
+  }
+}

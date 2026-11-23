@@ -1,0 +1,240 @@
+{
+  "format": "blueline-uml",
+  "version": 1,
+  "name": "Untitled model",
+  "author": "",
+  "modelVersion": "1.0",
+  "doc": "",
+  "rootId": "pksj8oz1d03lc",
+  "packages": {
+    "pksj8oz1d03lc": {
+      "id": "pksj8oz1d03lc",
+      "name": "Untitled model",
+      "parentId": null,
+      "doc": ""
+    }
+  },
+  "diagrams": {
+    "dgcf0tt7vx5nx": {
+      "id": "dgcf0tt7vx5nx",
+      "kind": "sequence",
+      "name": "Publish Exam (UC-13)",
+      "pkgId": "pksj8oz1d03lc",
+      "owner": null,
+      "doc": "",
+      "nodes": [
+        {
+          "id": "ndpoc35tzr4jv",
+          "el": "elbj71zt11w5b",
+          "x": 40,
+          "y": 40,
+          "w": 150,
+          "h": 485
+        },
+        {
+          "id": "ndj17usuhltgf",
+          "el": "el16233ckn2h7",
+          "x": 230,
+          "y": 40,
+          "w": 150,
+          "h": 485
+        },
+        {
+          "id": "nd2kujkzx80ff",
+          "el": "elhrnj38imbrj",
+          "x": 420,
+          "y": 40,
+          "w": 150,
+          "h": 485
+        },
+        {
+          "id": "nd2v8xlzr343x",
+          "el": "elci4mg1nu54l",
+          "x": 610,
+          "y": 40,
+          "w": 150,
+          "h": 485
+        },
+        {
+          "id": "nd4mc6xa3q88k",
+          "el": "el0ab26csebcz",
+          "x": 125,
+          "y": 125,
+          "w": 300,
+          "h": 40
+        }
+      ],
+      "links": [
+        {
+          "id": "lnnfanku4koe2",
+          "rel": "rlqnl28jte5fo",
+          "style": "direct",
+          "y": 185
+        },
+        {
+          "id": "ln2md8ejgihzx",
+          "rel": "rly4d2ztqtc6x",
+          "style": "direct",
+          "y": 230
+        },
+        {
+          "id": "lngs71w5e0ipc",
+          "rel": "rl5eem3u7l53n",
+          "style": "direct",
+          "y": 275
+        },
+        {
+          "id": "lnds01no3qgjf",
+          "rel": "rlor0wtluoj58",
+          "style": "direct",
+          "y": 320
+        },
+        {
+          "id": "lnrna30bjsgca",
+          "rel": "rl6ikz9q3jprt",
+          "style": "direct",
+          "y": 365
+        },
+        {
+          "id": "ln1oonpxghorg",
+          "rel": "rlq78dpowcb58",
+          "style": "direct",
+          "y": 410
+        }
+      ]
+    }
+  },
+  "elements": {
+    "elbj71zt11w5b": {
+      "id": "elbj71zt11w5b",
+      "type": "actorLifeline",
+      "name": "Instructor",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pksj8oz1d03lc",
+      "link": null
+    },
+    "el16233ckn2h7": {
+      "id": "el16233ckn2h7",
+      "type": "lifeline",
+      "name": ":GUI",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pksj8oz1d03lc",
+      "link": null
+    },
+    "elhrnj38imbrj": {
+      "id": "elhrnj38imbrj",
+      "type": "lifeline",
+      "name": "anInstructor: Instructor",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pksj8oz1d03lc",
+      "link": null
+    },
+    "elci4mg1nu54l": {
+      "id": "elci4mg1nu54l",
+      "type": "lifeline",
+      "name": "e: Exam",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pksj8oz1d03lc",
+      "link": null
+    },
+    "el0ab26csebcz": {
+      "id": "el0ab26csebcz",
+      "type": "note",
+      "name": "opt [exam has questions and no unsaved edits]",
+      "stereotype": "",
+      "doc": "",
+      "pkgId": "pksj8oz1d03lc",
+      "link": null
+    }
+  },
+  "relations": {
+    "rlqnl28jte5fo": {
+      "id": "rlqnl28jte5fo",
+      "type": "message",
+      "src": "elbj71zt11w5b",
+      "tgt": "el16233ckn2h7",
+      "name": "publish",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "sync",
+      "args": ""
+    },
+    "rly4d2ztqtc6x": {
+      "id": "rly4d2ztqtc6x",
+      "type": "message",
+      "src": "el16233ckn2h7",
+      "tgt": "elbj71zt11w5b",
+      "name": "press again to confirm",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "return",
+      "args": ""
+    },
+    "rl5eem3u7l53n": {
+      "id": "rl5eem3u7l53n",
+      "type": "message",
+      "src": "elbj71zt11w5b",
+      "tgt": "el16233ckn2h7",
+      "name": "confirm",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "sync",
+      "args": ""
+    },
+    "rlor0wtluoj58": {
+      "id": "rlor0wtluoj58",
+      "type": "message",
+      "src": "el16233ckn2h7",
+      "tgt": "elhrnj38imbrj",
+      "name": "code := publishExam",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "sync",
+      "args": "e"
+    },
+    "rl6ikz9q3jprt": {
+      "id": "rl6ikz9q3jprt",
+      "type": "message",
+      "src": "elhrnj38imbrj",
+      "tgt": "elci4mg1nu54l",
+      "name": "code := publish",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "sync",
+      "args": ""
+    },
+    "rlq78dpowcb58": {
+      "id": "rlq78dpowcb58",
+      "type": "message",
+      "src": "el16233ckn2h7",
+      "tgt": "elbj71zt11w5b",
+      "name": "code",
+      "srcMult": "",
+      "tgtMult": "",
+      "srcRole": "",
+      "tgtRole": "",
+      "doc": "",
+      "kind": "return",
+      "args": ""
+    }
+  }
+}
